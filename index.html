@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}Altoro Mutual - Home{% endblock %}
+{% block content %}
+
+<div class="hero-banner">
+  <div class="container">
+    {% if session.username %}
+      <h1>Welcome back, {{ session.name }}!</h1>
+      <p>Access your accounts, make transfers, and manage your finances.</p>
+      <a href="/dashboard" class="btn-primary">Go to Dashboard</a>
+    {% else %}
+      <h1>Welcome to Altoro Mutual</h1>
+      <p>Your trusted banking partner for personal and business financial needs.</p>
+      <a href="/login" class="btn-primary">Online Banking Login</a>
+    {% endif %}
+  </div>
+</div>
+
+<main class="main-content">
+  <div class="container">
+    <div class="promo-grid">
+      <div class="promo-card">
+        <h3><a href="/login">Online Banking with FREE Bill Pay</a></h3>
+        <p>No stamps, envelopes, or checks to write — giving you more time for what matters.</p>
+        <a href="/login" class="learn-more">Learn More →</a>
+      </div>
+      <div class="promo-card">
+        <h3>Business Credit Cards</h3>
+        <p>Improve efficiency and control expenses with a business credit card from Altoro Mutual.</p>
+        <a href="#" class="learn-more">Learn More →</a>
+      </div>
+      <div class="promo-card">
+        <h3>Privacy and Security</h3>
+        <p>Our 2000 employees are dedicated to protecting your privacy and security every day.</p>
+        <a href="#" class="learn-more">Learn More →</a>
+      </div>
+      <div class="promo-card">
+        <h3>Real Estate Financing</h3>
+        <p>Fast. Simple. Professional. Whether buying or building — we're here to help.</p>
+        <a href="#" class="learn-more">Learn More →</a>
+      </div>
+      <div class="promo-card">
+        <h3>Retirement Solutions</h3>
+        <p>See how Altoro Mutual can assist you through effective Retirement Solutions.</p>
+        <a href="#" class="learn-more">Learn More →</a>
+      </div>
+      <div class="promo-card highlight-card">
+        <h3>🎁 Win a Samsung Galaxy S10!</h3>
+        <p>Complete this short survey for a chance to win 1 of 5 smartphones!</p>
+        <a href="#" class="btn-primary btn-sm">Take Survey</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+{% endblock %}
